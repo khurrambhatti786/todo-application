@@ -98,6 +98,7 @@ footer {
   color: #6b7280;
 }
 
+/* Responsive mobile layout adjustment */
 @media (max-width: 600px) {
   body {
     padding: 12px;
